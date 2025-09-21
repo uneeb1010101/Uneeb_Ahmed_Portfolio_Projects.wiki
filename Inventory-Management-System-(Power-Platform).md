@@ -1,5 +1,5 @@
-### # Enterprise-grade inventory system built with Power Apps (Canvas), Dataverse, Power Automate, AI Builder, Power BI, and custom connectors (QuickBooks, Microsoft Graph API).
-### # Tracks end-to-end stock movements with barcode scanning, real-time updates, automated documents/approvals, finance sync, and executive dashboards.
+### Enterprise-grade inventory system built with Power Apps (Canvas), Dataverse, Power Automate, AI Builder, Power BI, and custom connectors (QuickBooks, Microsoft Graph API).
+### Tracks end-to-end stock movements with barcode scanning, real-time updates, automated documents/approvals, finance sync, and executive dashboards.
 
 ***
 
