@@ -2,6 +2,9 @@
 ### Tracks end-to-end stock movements with barcode scanning, real-time updates, automated documents/approvals, finance sync, and executive dashboards.
 
 ***
+![WhatsApp Image 2025-07-25 at 23 51 34_9f8b573a](https://github.com/user-attachments/assets/b63246fa-4786-4832-9daf-0cc0f5d56db0)
+![WhatsApp Image 2025-07-25 at 23 51 34_13b0a1fd](https://github.com/user-attachments/assets/6f58164c-554a-4647-b65d-61272167b92e)
+
 
 
 
