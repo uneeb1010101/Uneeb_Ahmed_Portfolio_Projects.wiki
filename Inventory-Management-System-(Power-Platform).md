@@ -2,6 +2,7 @@
 ### Tracks end-to-end stock movements with barcode scanning, real-time updates, automated documents/approvals, finance sync, and executive dashboards.
 
 ***
+###A few of the Real-time Design and functionalities covered.
 
 <p align="left">
   <img src="https://github.com/user-attachments/assets/ea19f66a-14dd-4986-b3fc-23ab2a8cd7a5" width="300">
