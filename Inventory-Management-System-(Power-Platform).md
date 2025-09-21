@@ -12,10 +12,16 @@
 ## **A few of the Real-time Design and functionalities covered.**
 
 
-<p align="left">
+<p align="center">
   <img src="https://github.com/user-attachments/assets/ea19f66a-14dd-4986-b3fc-23ab2a8cd7a5" width="300">
   <img src="https://github.com/user-attachments/assets/245615da-adf6-4d74-ae5c-7ec33fef9217" width="300">
+</p>
+
+***
+
+<p align="center">
 <img src="https://github.com/user-attachments/assets/35fe9703-3ff7-442f-ab5c-afda11220c66" width="300">
+<img src="https://github.com/user-attachments/assets/c3982c1c-8b83-4b0d-a4cb-bcd7710fca71" width="300">
 </p>
 
 
@@ -50,6 +56,11 @@
 <p align="center">
   <img src="https://github.com/user-attachments/assets/0b1acecb-55f0-4ef5-885f-fed0672a5a82" width="300">
   <img src="https://github.com/user-attachments/assets/11bfdd5c-1a19-4e9d-9ff7-5465871242d0" width="300">
+</p>
+
+***
+
+<p align="center">
 <img src="https://github.com/user-attachments/assets/4e1e8b9a-c06f-4f88-ad2d-41f058451639" width="300">
 <img src="https://github.com/user-attachments/assets/2c6dc83d-c7de-4b9f-922a-4cfe9eba0dd2" width="300">
 </p>
