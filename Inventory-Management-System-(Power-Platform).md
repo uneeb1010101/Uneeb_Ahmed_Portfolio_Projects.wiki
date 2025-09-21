@@ -3,7 +3,7 @@
 
 ***
 
-<p align="center">
+<p align="left">
   <img src="https://github.com/user-attachments/assets/ea19f66a-14dd-4986-b3fc-23ab2a8cd7a5" width="300">
   <img src="https://github.com/user-attachments/assets/245615da-adf6-4d74-ae5c-7ec33fef9217" width="300">
 <img src="https://github.com/user-attachments/assets/35fe9703-3ff7-442f-ab5c-afda11220c66" width="300">
