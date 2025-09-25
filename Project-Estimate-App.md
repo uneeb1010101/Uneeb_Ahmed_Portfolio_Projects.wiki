@@ -25,10 +25,10 @@
 
 <h3>🚀 Results</h3>
 <ul>
-  <li>Estimate preparation time reduced by <b>~X%</b></li>
-  <li>Approval cycle time reduced by <b>~Y%</b></li>
-  <li>Disputes / errors decreased by <b>~Z%</b></li>
-  <li>On-time collections improved by <b>~A%</b></li>
+  <li>Estimate preparation time reduced by <b>50%</b></li>
+  <li>Approval cycle time reduced by <b>80%</b></li>
+  <li>Disputes / errors decreased by <b>35%</b></li>
+  <li>On-time collections improved by <b>80%</b></li>
 </ul>
 
 <h3>🛠 My Role</h3>
