@@ -35,18 +35,6 @@ Managers receive structured tickets instantly for faster triage.
   <li>Structured payload from Adaptive Card → reliable downstream automations</li>
 </ul>
 
-<h3>📷 Screenshots</h3>
-<p>
-  <img src="YOUR_IMAGE_URL_HERE" width="420" alt="Trigger & greeting" />
-  <img src="YOUR_IMAGE_URL_HERE" width="420" alt="Branching: Yes / No / Other conditions" />
-</p>
-<p>
-  <img src="YOUR_IMAGE_URL_HERE" width="420" alt="Adaptive Card: ticket form" />
-  <img src="YOUR_IMAGE_URL_HERE" width="420" alt="User confirmation & submit" />
-</p>
-<p>
-  <img src="YOUR_IMAGE_URL_HERE" width="420" alt="Submission success message" />
-</p>
 
 <h3>✅ Why it matters</h3>
 <p>
@@ -55,7 +43,7 @@ gives IT teams complete, structured tickets they can act on immediately.
 Less email ping-pong, more time fixing problems.
 </p>
 
-<h3>🔗 Link</h3>
+<h3>📷 Screenshots</h3>
 <p align="center">
   
 <img width="432" height="397" alt="Screenshot (111)" src="https://github.com/user-attachments/assets/d4303e96-bb83-405e-83a8-9f0e828d2a10" />
